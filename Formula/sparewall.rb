@@ -3,28 +3,28 @@
 class Sparewall < Formula
   desc "CLI for Sparewall, an image-based Linux firewall"
   homepage "https://sparewall.org"
-  version "0.11.0"
+  version "0.11.1"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/sparewall/sparewall/releases/download/v0.11.0/sparewall-0.11.0-aarch64-darwin.tar.gz"
-      sha256 "5d5993ffcc871d2de434f8fc732602e284653fa130385e2a87a5d00164311fd5"
+      url "https://github.com/sparewall/sparewall/releases/download/v0.11.1/sparewall-0.11.1-aarch64-darwin.tar.gz"
+      sha256 "2645d925aa8052877c846fd7d617d29f098d98729a13e47c1288b97fa088497b"
     end
     on_intel do
-      url "https://github.com/sparewall/sparewall/releases/download/v0.11.0/sparewall-0.11.0-x86_64-darwin.tar.gz"
-      sha256 "844cf5326e9c3f63ca08868c87a68bfc7116c949962f6d5fca37abc828865e5e"
+      url "https://github.com/sparewall/sparewall/releases/download/v0.11.1/sparewall-0.11.1-x86_64-darwin.tar.gz"
+      sha256 "1ba52b900e876064e98718a9e0de5b3224f2e33c65d780e94eacb973f451175a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sparewall/sparewall/releases/download/v0.11.0/sparewall-0.11.0-x86_64-linux.tar.gz"
-      sha256 "571af1de085ace150e2006287c87d34a0dc945b3899941978df4822cf8c30c83"
+      url "https://github.com/sparewall/sparewall/releases/download/v0.11.1/sparewall-0.11.1-x86_64-linux.tar.gz"
+      sha256 "80971f15a171c5e9205bf3fe15d413e96ff039f0fe4146793eb11c92c1205b8a"
     end
     on_arm do
-      url "https://github.com/sparewall/sparewall/releases/download/v0.11.0/sparewall-0.11.0-aarch64-linux.tar.gz"
-      sha256 "c2e45e04660cc16a51f62988ce3e93c58d2d3798cde5454f8260e97f512ade2a"
+      url "https://github.com/sparewall/sparewall/releases/download/v0.11.1/sparewall-0.11.1-aarch64-linux.tar.gz"
+      sha256 "21553ff63c35e49bd9726905cfc5516b7fdb4ab7d6ba7003d7698ca95314bce2"
     end
   end
 
